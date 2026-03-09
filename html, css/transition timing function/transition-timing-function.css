@@ -1,0 +1,49 @@
+.container div {
+    height: 87px;
+    width: 87px;
+    background-color: rgb(172, 255, 172);
+
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    margin: 2px;
+    border: 1px dashed green;
+    border-radius: 8px;
+}
+
+.container {
+    border: 2px dashed rgb(31, 252, 93);
+    border-radius: 20px;
+    padding: 20px;
+    width: 800px;
+    margin: 30px auto;
+}
+.container:hover .ease {
+    transform: translate(700px);
+    transition: transform 4s ease;
+}
+.container:hover .ease-in {
+    transform: translate(700px);
+    transition: transform 4s ease-in;
+}
+
+.container:hover .ease-out {
+    transform: translate(700px);
+    transition: transform 4s ease-out;
+}
+.container:hover .ease-in-out {
+    transform: translate(700px);
+    transition: transform 4s ease-in-out;
+}
+.container:hover .linear {
+    transform: translate(700px);
+    transition: transform 4s linear;
+}
+.container:hover .step-start {
+    transform: translate(700px);
+    transition: transform 4s step-start;
+}
+.container:hover .step-end {
+    transform: translate(700px);
+    transition: transform 4s step-end;
+}

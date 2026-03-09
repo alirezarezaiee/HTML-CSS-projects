@@ -1,0 +1,172 @@
+* {
+    background-color: rgb(147, 255, 230);
+}
+
+.a {
+    font-family: sans-serif;
+    color: rgb(39, 92, 207);
+    font-size: 30px;
+}
+
+.header {
+    width: 1200px;
+    height: 70px;
+
+    margin: 40px auto 0px;
+    text-align: center;
+}
+
+.boss {
+    width: 100%;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.box1 {
+    width: 300px;
+    height: 650px;
+    border: 0px solid rgb(87, 167, 87);
+    display: inline-block;
+    padding: 0 20px;
+    margin: 0px 20px 30px;
+    border-radius: 15px;
+    box-shadow: 0px 0px 20px rgb(54, 138, 54);
+}
+
+.box2 {
+    width: 300px;
+    height: 650px;
+    border: 0px solid rgb(87, 167, 87);
+    display: inline-block;
+    padding: 0 20px;
+    margin: 0px 20px 30px;
+
+    border-radius: 15px;
+    box-shadow: 0px 0px 20px rgb(54, 138, 54);
+}
+
+h2 {
+    padding: 1px 20px;
+    color: rgb(39, 92, 207);
+    font-family: arial;
+}
+
+p {
+    font-weight: bolder;
+    font-size: 24px;
+    padding: 1px 20px;
+    color: rgb(39, 92, 207);
+    font-family: arial;
+}
+
+/* p:hover {
+    background-color: rgb(90, 188, 129);
+    color: rgb(10, 112, 76);
+} */
+/*
+h2:hover {
+    background-color: rgb(90, 188, 129);
+    color: rgb(10, 112, 76);
+} */
+
+/* p:first-child{
+    background-color: rgb(90, 188, 129);
+    color: rgb(10, 112, 76);
+} */
+
+/* h2:first-child{
+    background-color: rgb(90, 188, 129);
+    color: rgb(10, 112, 76);
+} */
+
+/* p:last-child{
+    background-color: rgb(90, 188, 129);
+    color: rgb(10, 112, 76);
+} */
+
+/* h2:last-child{
+    background-color: rgb(90, 188, 129);
+    color: rgb(10, 112, 76);
+} */
+
+/* p:first-of-type{
+    background-color: rgb(90, 188, 129);
+    color: rgb(10, 112, 76);
+} */
+
+/* h2:first-of-type{
+    background-color: rgb(90, 188, 129);
+    color: rgb(10, 112, 76);
+} */
+
+/* p:last-of-type{
+    background-color: rgb(90, 188, 129);
+    color: rgb(10, 112, 76);
+}  */
+
+/* h2:last-of-type {
+    background-color: rgb(90, 188, 129);
+    color: rgb(10, 112, 76);
+} */
+
+/* p:only-child{
+    background-color: rgb(90, 188, 129);
+    color: rgb(10, 112, 76);
+} */
+
+/* h2:only-child{
+    background-color: rgb(90, 188, 129);
+    color: rgb(10, 112, 76);
+} */
+
+/* p:nth-child(2){
+    background-color: rgb(90, 188, 129);
+    color: rgb(10, 112, 76);
+} */
+
+/* h2:nth-child(4){
+    background-color: rgb(90, 188, 129);
+    color: rgb(10, 112, 76);
+} */
+
+/* p:nth-last-child(3){
+    background-color: rgb(90, 188, 129);
+    color: rgb(10, 112, 76);
+} */
+
+/* h2:nth-last-child(2){
+    background-color: rgb(90, 188, 129);
+    color: rgb(10, 112, 76);
+} */
+
+/* p:nth-of-type(3){
+    background-color: rgb(90, 188, 129);
+    color: rgb(10, 112, 76);
+} */
+
+/* h2:nth-of-type(3){
+    background-color: rgb(90, 188, 129);
+    color: rgb(10, 112, 76);
+} */
+
+/* p:nth-last-of-type(4){
+    background-color: rgb(90, 188, 129);
+    color: rgb(10, 112, 76);
+} */
+
+/* h2:nth-last-of-type(4){
+    background-color: rgb(90, 188, 129);
+    color: rgb(10, 112, 76);
+} */
+
+/* p:only-of-type{
+    background-color: rgb(90, 188, 129);
+    color: rgb(10, 112, 76);
+} */
+
+/* h2:only-of-type{
+    background-color: rgb(90, 188, 129);
+    color: rgb(10, 112, 76);
+} */

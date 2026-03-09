@@ -1,0 +1,107 @@
+#pic1 {
+    height: 660px;
+    width: 80%;
+    border-radius: 120px;
+    margin-top: 30px;
+    border: 3px solid gray;
+}
+.parv {
+    text-align: center;
+}
+#form {
+    text-align: center;
+}
+
+h1 {
+    font-size: 40;
+    text-align: center;
+}
+.email {
+    background-color: rgb(220, 218, 218);
+    height: 35px;
+    width: 280px;
+    border-color: transparent;
+}
+
+.email1 {
+    margin-right: 15px;
+}
+p {
+    font-size: 18px;
+    display: inline;
+}
+
+:placeholder-shown {
+    font-size: 15px;
+}
+textarea {
+    background-color: rgb(220, 218, 218);
+    height: 100px;
+    width: 430px;
+    border-color: transparent;
+    margin-top: 8px;
+}
+#textarea {
+    text-align: left;
+    margin-left: 600px;
+}
+.button {
+    display: inline-block;
+    width: 130px;
+    height: 45px;
+    background-color: rgb(25, 226, 119);
+    border-color: transparent;
+    color: white;
+    text-align: center;
+    font-size: 21px;
+}
+#green_box {
+    height: 260px;
+    width: 80%;
+    display: block;
+    margin: 40px auto;
+    text-align: center;
+    border: transparent;
+    border-radius: 30px;
+    background-color: rgb(212, 254, 221);
+}
+h4 {
+    margin: 1px 0px 20px;
+    font-size: 17px;
+}
+#pic2 {
+    width: 290px;
+    height: 270px;
+
+    border: 3px solid gray;
+    border-radius: 50%;
+    /* margin-left: 14px; */
+}
+#white_box {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 200px;
+}
+#last_input {
+    background-color: rgb(220, 218, 218);
+    height: 30px;
+    width: 280px;
+    border-color: transparent;
+}
+#button2 {
+    height: 30px;
+    width: 90px;
+    background-color: rgb(25, 226, 119);
+    color: white;
+    text-align: center;
+    border-color: transparent;
+    font-size: 16px;
+}
+h3 {
+    text-align: left;
+    font-size: 26px;
+}
+h2 {
+    text-align: center;
+    font-size: 26px;
+}

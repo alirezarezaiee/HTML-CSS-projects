@@ -1,0 +1,35 @@
+.box1 {
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    position: relative;
+    left: 400px;
+    top: 60px;
+    z-index: 0;
+}
+.box2 {
+    width: 100px;
+    height: 100px;
+    background-color: green;
+    position: relative;
+    left: 450px;
+    z-index: -1;
+}
+.box3 {
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+    position: relative;
+    left: 480px;
+    bottom: 90px;
+    z-index: 1;
+}
+.box4 {
+    width: 100px;
+    height: 100px;
+    background-color: yellow;
+    position: relative;
+    left: 410px;
+    bottom: 160px;
+    z-index: -2;
+}
